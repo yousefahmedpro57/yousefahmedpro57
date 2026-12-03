@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Yousef Ahmed! 👋
 
-<!--
-**yousefahmedpro57/yousefahmedpro57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Data Engineer
+I specialize in building scalable data pipelines, data warehousing, and transforming raw data into actionable insights. Passionate about Big Data technologies and cloud architectures.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+**Languages:** Python, SQL
+**Data Engineering:** Apache Airflow, Apache Spark, ETL Pipelines, Data Warehousing
+**Cloud & Tools:** Azure, Docker, Git, Linux
+
+---
+
+### 🚀 What I'm currently working on
+- Building robust ETL pipelines and data architectures.
+- Exploring real-world Data Engineering projects (Check my pinned repos below!).
+
+---
+
+### 📫 How to reach me
+- **LinkedIn:** [Yousef Ahmed](www.linkedin.com/in/yousef-ahmed-hassanien)
