@@ -22,11 +22,6 @@ I specialize in building scalable data pipelines, data warehousing, and transfor
 - **LinkedIn:** [Yousef Ahmed](www.linkedin.com/in/yousef-ahmed-hassanien)
 ---
 
-### 📊 My GitHub Stats
-![Yousef's GitHub stats](https://github-readme-stats.vercel.app/api?username=yousefahmedpro57&show_icons=true&theme=radical)
-
----
-
 ### 💻 Languages & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
