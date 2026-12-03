@@ -20,3 +20,10 @@ I specialize in building scalable data pipelines, data warehousing, and transfor
 
 ### 📫 How to reach me
 - **LinkedIn:** [Yousef Ahmed](www.linkedin.com/in/yousef-ahmed-hassanien)
+---
+
+### 📊 My GitHub Stats
+![Yousef's GitHub stats](https://github-readme-stats.vercel.app/api?username=yousefahmedpro57&show_icons=true&theme=radical)
+
+### 🧠 Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yousefahmedpro57&layout=compact&theme=radical)
